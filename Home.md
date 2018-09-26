@@ -25,6 +25,7 @@
 * Репозиторий: https://github.com/plansnet/plansnet
 * Доска заданий: https://www.pivotaltracker.com/n/projects/2197063
 * Дополнительно: https://drive.google.com/drive/folders/1JY1lRoQlMy-YmMf1s3ENK6d_aR2utSN4
+* Риски: https://docs.google.com/document/d/1DAtiPHlPvovsi8c1cYb9jp-GAgjDAreaump--5rmGfQ/edit?usp=sharing
 
 ## UI maket
 * Screen flow: https://drive.google.com/file/d/1BTISKQaS8TWoUQyNifeZiE1xLoglDmbz/view?usp=sharing
