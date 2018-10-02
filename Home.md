@@ -31,3 +31,7 @@
 ## UI maket
 * Screen flow: https://drive.google.com/file/d/1BTISKQaS8TWoUQyNifeZiE1xLoglDmbz/view?usp=sharing
 * Wireframe: https://drive.google.com/file/d/1DqZAKQbeKllxmTs7I35-iGIK6z8qhAPf/view?usp=sharing
+## Первые правки
+* Обновленная диаграмма Гантта: https://drive.google.com/file/d/1bclmmIBBUvOpyraB8LUMBhH1T5VbmQW-/view?usp=sharing
+* Обновлённые требования и риски: https://drive.google.com/open?id=18k2n-FkznCsQSKDY0tY5_UUHjYR4Vxlt0lfJcrWDTiM
+* В Pivotal Tracker тоже обновили задачи
