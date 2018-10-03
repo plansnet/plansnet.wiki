@@ -27,6 +27,7 @@
 * Дополнительно: https://drive.google.com/drive/folders/1JY1lRoQlMy-YmMf1s3ENK6d_aR2utSN4
 * Риски: https://docs.google.com/document/d/1DAtiPHlPvovsi8c1cYb9jp-GAgjDAreaump--5rmGfQ/edit?usp=sharing
 * Диаграмма: https://drive.google.com/file/d/1LhxCsK1Qr0y0kbloR2BTgFIv3obdqw-S/view?usp=sharing
+* Техническое задание: https://docs.google.com/document/d/1Jd6a5i99mGRpzVK0maDgtTlVgbyVOhD0c4wMk3gc4PI/edit?usp=sharing
 
 ## UI maket
 * Screen flow: https://drive.google.com/file/d/1BTISKQaS8TWoUQyNifeZiE1xLoglDmbz/view?usp=sharing
@@ -34,4 +35,4 @@
 ## Первые правки
 * Обновленная диаграмма Гантта: https://drive.google.com/file/d/1bclmmIBBUvOpyraB8LUMBhH1T5VbmQW-/view?usp=sharing
 * Обновлённые требования и риски: https://drive.google.com/open?id=18k2n-FkznCsQSKDY0tY5_UUHjYR4Vxlt0lfJcrWDTiM
-* В Pivotal Tracker тоже обновили задачи
+* В Pivotal Tracker тоже обновили 
