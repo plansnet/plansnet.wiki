@@ -36,3 +36,6 @@
 * Обновленная диаграмма Гантта: https://drive.google.com/file/d/1bclmmIBBUvOpyraB8LUMBhH1T5VbmQW-/view?usp=sharing
 * Обновлённые требования и риски: https://drive.google.com/open?id=18k2n-FkznCsQSKDY0tY5_UUHjYR4Vxlt0lfJcrWDTiM
 * В Pivotal Tracker тоже обновили 
+## Тесты
+* Тестовый план: https://docs.google.com/document/d/1LE_i_3QOci9_77cTVHuSGuczXnC0kibHMMjq_p39oIU/edit?usp=sharing
+* Тесты интерфейса: https://docs.google.com/document/d/1jJdNZBLx6B5ugXXyx1CWC5cSosYZsif1E-QKthdpcZ4/edit?usp=sharing
